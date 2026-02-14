@@ -82,10 +82,9 @@ public class GuesstheNumber : MonoBehaviour
         }
         else
         {   
-            tries--;
             textResult.text = "Please enter a valid number. You have " + tries + " tries left.";
         }
-        //Checks if player's input is not a valid integer, updates tries and text result accoridingly
+        //Checks if player's input is not a valid integer, updates and text result accoridingly
 
         inputFieldUser.text = "";
         //clears input field to allow a new guess.
